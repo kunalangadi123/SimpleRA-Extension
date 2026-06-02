@@ -1,0 +1,3 @@
+Src_NodeID,Dest_NodeID,Weight,B1,B2,B3
+1,2,15,0,1,1
+2,3,16,1,1,1
